@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ยำยายตือ | แซ่บนัวถึงใจ สดใหม่ทุกกล่อง</title>
+  <meta name="description" content="Sale Page ร้านยำยายตือ ร้านยำรสเด็ด แซ่บนัว สด สะอาด เครื่องแน่น พร้อมโปรโมชั่นสุดคุ้ม" />
+  <style>
+    :root{
+      --red:#d90429;
+      --red-dark:#9d0208;
+      --orange:#ff6b00;
+      --yellow:#ffd166;
+      --green:#70e000;
+      --dark:#121212;
+      --dark-2:#1e1e1e;
+      --light:#fff8f5;
+      --white:#ffffff;
+      --gray:#d9d9d9;
+      --shadow:0 12px 30px rgba(0,0,0,.18);
+      --radius:20px;
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+    font-family: 'Kanit', sans-serif;
+    font-size: 18px;
+    background: linear-gradient(180deg, #fff7f4 0%, #fff2ee 100%);
+    color: var(--dark);
+    line-height: 1.8;
+    }
+
+    img{
+      max-width:100%;
+      display:block;
+    }
+
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    .container{
+      width:min(1120px, 92%);
+      margin:0 auto;
+    }
+
+    .section{
+      padding:72px 0;
+    }
+
+    .section-title{
+    font-size: clamp(2.2rem, 4vw, 3rem);
+    font-weight: 800;
+    text-align:center;
+    margin-bottom:14px;
+    color: var(--red-dark);
+    line-height:1.25;
+    }
+
+    .section-subtitle{
+    text-align:center;
+    color:#333;
+    max-width:760px;
+    margin:0 auto 40px;
+    font-size:1.18rem;
+    line-height:1.8;
+    }
+
+    .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:16px 30px;
+    border-radius:999px;
+    font-weight:800;
+    font-size:1.1rem;
+    text-align:center;
+    }
+
+    .btn-primary{
+    background: linear-gradient(90deg,#ff2a2a,#ff6a00);
+    color:#ffffff;
+    font-size:1.2rem;
+    font-weight:900;
+    padding:18px 32px;
+    border-radius:999px;
+    border:3px solid white;
+    text-shadow:0 3px 10px rgba(0,0,0,.6);
+    letter-spacing:0.5px;
+    }
+
+    .btn-primary:hover{
+    transform:scale(1.06);
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+    }
+
+    .btn-secondary{
+    background:#ffffff;
+    color:#8b0000;
+    border:2px solid #ff3c00;
+    font-weight:800;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    }
+
+    .hero{
+      background:
+        radial-gradient(circle at top right, rgba(255,209,102,.45), transparent 25%),
+        radial-gradient(circle at left center, rgba(112,224,0,.22), transparent 22%),
+        linear-gradient(135deg, #3b0005 0%, #8b0000 38%, #d90429 68%, #ff6b00 100%);
+      color:var(--white);
+      padding:84px 0 56px;
+      overflow:hidden;
+    }
+
+    .hero-wrap{
+      display:grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap:36px;
+      align-items:center;
+    }
+
+    .badge{
+      display:inline-block;
+      background: rgba(255,255,255,.16);
+      border:1px solid rgba(255,255,255,.25);
+      padding:8px 14px;
+      border-radius:999px;
+      margin-bottom:18px;
+      font-weight:700;
+      font-size:.95rem;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero h1{
+    font-size: clamp(2.5rem, 5vw, 4.6rem);
+    line-height:1.12;
+    margin-bottom:16px;
+    font-weight:900;
+    text-shadow: 0 3px 10px rgba(0,0,0,.25);
+    }
+
+    .hero p{
+    font-size:1.22rem;
+    max-width:620px;
+    color:#ffffff;
+    margin-bottom:24px;
+    line-height:1.85;
+    }
+
+    .hero-actions{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-bottom:24px;
+    }
+
+    .hero-points{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap:12px;
+      margin-top:18px;
+    }
+
+    .hero-points div{
+      background: rgba(255,255,255,.12);
+      border:1px solid rgba(255,255,255,.18);
+      padding:14px;
+      border-radius:16px;
+      font-weight:600;
+    }
+
+    .hero-visual{
+      position:relative;
+    }
+
+    .hero-card{
+      background: rgba(255,255,255,.1);
+      border:1px solid rgba(255,255,255,.16);
+      border-radius:28px;
+      padding:18px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .food-display{
+    border-radius:24px;
+    min-height:420px;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.15), rgba(255,255,255,.05)),
+        url('images/hero.jpg') center/cover no-repeat;
+    position:relative;
+    overflow:hidden;
+    }
+
+    .food-label{
+    position:absolute;
+    left:18px;
+    bottom:-18px;
+    background: rgba(0,0,0,.72);
+    color: var(--white);
+    padding:16px 20px;
+    border-radius:18px;
+    max-width:320px;
+    font-size:1.05rem;
+    line-height:1.7;
+    }
+
+    .floating-tag{
+    position:absolute;
+    background: var(--yellow);
+    color:#2b0000;
+    font-weight:900;
+    font-size:1.05rem;
+    padding:14px 22px;
+    border-radius:999px;
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
+    }
+
+    .tag-1{
+      top:-10px;
+      right:-8px;
+      transform: rotate(8deg);
+    }
+
+    .tag-2{
+    left:-20px;
+    bottom:-38px;
+    transform: rotate(0deg);
+    background:#64dd17;
+    color:#0b2e00;
+    font-size:1.05rem;
+    font-weight:800;
+    }
+
+    .pain-grid,
+    .benefit-grid,
+    .review-grid,
+    .faq-grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:22px;
+    }
+
+    .card{
+      background: var(--white);
+      border-radius: var(--radius);
+      padding:24px;
+      box-shadow: var(--shadow);
+    }
+
+    .pain-card{
+      border-top:6px solid var(--red);
+    }
+
+    .pain-card h3,
+    .benefit-card h3,
+    .review-card h3{
+      margin-bottom:10px;
+      color: var(--red-dark);
+      font-size:1.2rem;
+    }
+
+    .solution{
+      background: linear-gradient(180deg, #fff 0%, #fff4ef 100%);
+    }
+
+    .solution-wrap{
+      display:grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap:28px;
+      align-items:center;
+    }
+
+    .solution-image{
+    border-radius:28px;
+    min-height:420px;
+    background:
+        linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.15)),
+        url('images/menu1.jpg') center/cover no-repeat;
+    box-shadow: var(--shadow);
+    }
+
+    .solution-list{
+      display:grid;
+      gap:16px;
+    }
+
+    .solution-item{
+      background: var(--white);
+      border-left:6px solid var(--orange);
+      border-radius:18px;
+      padding:18px 18px 18px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .solution-item strong{
+      display:block;
+      margin-bottom:6px;
+      color: var(--red-dark);
+      font-size:1.08rem;
+    }
+
+    .menu-grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:24px;
+    }
+
+    .menu-card{
+      overflow:hidden;
+      padding:0;
+      background: var(--white);
+      border-radius:24px;
+      box-shadow: var(--shadow);
+      transition: .25s ease;
+    }
+
+    .menu-card:hover{
+      transform: translateY(-6px);
+    }
+
+    .menu-image{
+      height:240px;
+      background-size:cover;
+      background-position:center;
+    }
+
+    .menu-content{
+      padding:22px;
+    }
+
+    .menu-title{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      gap:10px;
+      margin-bottom:10px;
+    }
+
+    .menu-title h3{
+      font-size:1.2rem;
+      color: var(--red-dark);
+    }
+
+    .price{
+      background: linear-gradient(90deg, var(--red), var(--orange));
+      color:var(--white);
+      padding:8px 14px;
+      border-radius:999px;
+      font-weight:800;
+      white-space:nowrap;
+      font-size:.95rem;
+    }
+
+    .menu-content p{
+      color:#555;
+      margin-bottom:18px;
+    }
+
+    .menu-tags{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin-bottom:18px;
+    }
+
+    .menu-tags span{
+      background:#fff0eb;
+      color:var(--red-dark);
+      padding:7px 11px;
+      border-radius:999px;
+      font-size:.88rem;
+      font-weight:700;
+    }
+
+    .benefits{
+      background: linear-gradient(180deg, #fff4ef 0%, #fff 100%);
+    }
+
+    .benefit-card{
+      border-bottom:6px solid var(--green);
+    }
+
+    .review-card{
+      position:relative;
+    }
+
+    .stars{
+      color:#ff9900;
+      font-size:1.1rem;
+      margin-bottom:10px;
+    }
+
+    .promo{
+      background: linear-gradient(135deg, #7f0000 0%, #d90429 58%, #ff6b00 100%);
+      color:var(--white);
+    }
+
+    .promo-box{
+      background: rgba(255,255,255,.1);
+      border:1px solid rgba(255,255,255,.18);
+      backdrop-filter: blur(8px);
+      border-radius:28px;
+      padding:36px;
+      text-align:center;
+      box-shadow: var(--shadow);
+    }
+
+    .promo-box h2{
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom:14px;
+      font-weight:900;
+    }
+
+    .promo-box p{
+      max-width:760px;
+      margin:0 auto 24px;
+      color:#fff1f1;
+    }
+
+    .promo-tags{
+      display:flex;
+      justify-content:center;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-bottom:24px;
+    }
+
+    .promo-tags span{
+      background: rgba(255,255,255,.16);
+      padding:12px 16px;
+      border-radius:999px;
+      font-weight:800;
+      border:1px solid rgba(255,255,255,.18);
+    }
+
+    .faq-item{
+      background: var(--white);
+      border-radius:18px;
+      padding:22px;
+      box-shadow: var(--shadow);
+    }
+
+    .faq-item h3{
+      color:var(--red-dark);
+      margin-bottom:8px;
+      font-size:1.08rem;
+    }
+
+    .final-cta{
+      background:
+        radial-gradient(circle at top left, rgba(255,209,102,.35), transparent 22%),
+        linear-gradient(135deg, #2b0000 0%, #7f0000 35%, #d90429 72%, #ff6b00 100%);
+      color:var(--white);
+      text-align:center;
+    }
+
+    .final-cta h2{
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight:900;
+      margin-bottom:14px;
+    }
+
+    .final-cta p{
+      max-width:760px;
+      margin:0 auto 24px;
+      color:#fff1f1;
+    }
+
+    .contact-box{
+      display:flex;
+      justify-content:center;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-top:18px;
+      font-weight:700;
+    }
+
+    .contact-chip{
+      background: rgba(255,255,255,.12);
+      border:1px solid rgba(255,255,255,.18);
+      padding:12px 18px;
+      border-radius:999px;
+    }
+
+    footer{
+      background:#140304;
+      color:#ffdede;
+      text-align:center;
+      padding:20px 12px;
+      font-size:.95rem;
+    }
+
+    @media (max-width: 980px){
+      .hero-wrap,
+      .solution-wrap,
+      .menu-grid,
+      .pain-grid,
+      .benefit-grid,
+      .review-grid,
+      .faq-grid{
+        grid-template-columns: 1fr;
+      }
+
+      .hero{
+        padding-top:60px;
+      }
+
+      .hero-points{
+        grid-template-columns: 1fr;
+      }
+
+      .food-display,
+      .solution-image{
+        min-height:320px;
+      }
+    }
+
+    @media (max-width: 640px){
+      .section{
+        padding:58px 0;
+      }
+
+      .card,
+      .faq-item{
+        padding:20px;
+      }
+
+      .promo-box{
+        padding:26px 20px;
+      }
+
+      .menu-image{
+        height:220px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container hero-wrap">
+      <div>
+        <div class="badge">🔥 ร้านยำรสเด็ดที่สายแซ่บต้องลอง</div>
+        <h1>ยำยายตือ<br>แซ่บนัวถึงใจ สดใหม่ทุกกล่อง</h1>
+        <p>
+          ร้านยำสุดจัดจ้านสำหรับคนรักความแซ่บแบบถึงเครื่อง วัตถุดิบสด สะอาด
+          เครื่องแน่น น้ำยำนัวเข้มข้น เลือกระดับความเผ็ดได้ สั่งง่าย อร่อยไว ถูกใจทุกคำ
+        </p>
+
+        <div class="hero-actions">
+          <a href="#order" class="btn btn-primary">สั่งยำตอนนี้</a>
+          <a href="#menu" class="btn btn-secondary">ดูเมนูขายดี</a>
+        </div>
+
+        <div class="hero-points">
+          <div>🔥 วัตถุดิบสดใหม่ทุกวัน</div>
+          <div>😋 เครื่องแน่น คุ้มราคา</div>
+          <div>🌶️ เลือกระดับความเผ็ดได้</div>
+          <div>🥗 ทำสดใหม่ทุกออเดอร์</div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="food-display">
+            <div class="food-label">
+                <strong style="font-size:1.3rem; font-weight:800;">เมนูฮิตประจำร้าน</strong>
+              <div>ยำทะเลรวมรสแซ่บนัว จัดเต็มทั้งกุ้ง หมึก หอย พร้อมน้ำยำสูตรเด็ด</div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-tag tag-1">🔥 ขายดีอันดับ 1</div>
+        <div class="floating-tag tag-2">🚨 โปรแรงวันนี้</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">เคยเจอปัญหาแบบนี้ไหม?</h2>
+
+      <div class="pain-grid">
+        <div class="card pain-card">
+          <h3>อยากกินยำ แต่ไม่มั่นใจความสะอาด</h3>
+          <p>หลายร้านดูน่ากิน แต่พอจะสั่งจริงก็ไม่มั่นใจเรื่องวัตถุดิบ ความสด และการแพ็กอาหาร</p>
+        </div>
+        <div class="card pain-card">
+          <h3>บางร้านให้เครื่องน้อย ไม่คุ้มราคา</h3>
+          <p>รูปกับของจริงไม่ตรง ได้ของน้อย รสชาติธรรมดา กินแล้วไม่สะใจ เสียเงินฟรีแบบน่าเสียดาย</p>
+        </div>
+        <div class="card pain-card">
+          <h3>รสชาติไม่คงที่</h3>
+          <p>บางครั้งอร่อย บางครั้งจืด บางครั้งเผ็ดเกินไป ทำให้ไม่กล้าสั่งซ้ำ แม้อยากกินยำบ่อยแค่ไหน</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section solution">
+    <div class="container solution-wrap">
+      <div class="solution-image"></div>
+
+      <div>
+        <h2 class="section-title" style="text-align:left; margin-bottom:10px;">ยำยายตือ แก้ปัญหานี้ให้คุณ</h2>
+        <p class="section-subtitle" style="text-align:left; margin:0 0 24px;">
+          เราตั้งใจทำร้านยำที่ “แซ่บจริง สดจริง และคุ้มจริง” เพื่อให้ทุกกล่องที่ถึงมือลูกค้าอร่อยจนคุณต้องติดใจ
+        </p>
+
+        <div class="solution-list">
+          <div class="solution-item">
+            <strong>วัตถุดิบสดใหม่ทุกวัน</strong>
+            ใช้ของสด คัดคุณภาพ และเตรียมอย่างพิถีพิถันเพื่อให้ได้รสชาติที่มั่นใจได้ทุกออเดอร์
+          </div>
+          <div class="solution-item">
+            <strong>น้ำยำสูตรนัวเข้มข้น</strong>
+            รสจัดจ้าน กลมกล่อม ครบเปรี้ยว เค็ม หวาน เผ็ด แบบสายยำตัวจริงต้องชอบ
+          </div>
+          <div class="solution-item">
+            <strong>เครื่องแน่น คุ้มราคา</strong>
+            ไม่ใช่แค่ถ่ายรูปสวย แต่กินจริงก็แน่นจริง อิ่มจริง จัดเต็มทุกกล่อง
+          </div>
+          <div class="solution-item">
+            <strong>เลือกความเผ็ดได้</strong>
+            เผ็ดน้อย เผ็ดกลาง หรือเผ็ดสุด แซ่บระดับไหนก็สั่งได้ตามใจคุณ
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="container">
+      <h2 class="section-title">เมนูขายดีประจำร้าน</h2>
+      <p class="section-subtitle">
+        คัดเมนูตัวท็อปที่ทั้งลูกค้าสั่งซ้ำบ่อยที่สุด อร่อย เแซ่บ ทุกเมนู
+      </p>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-image" style="background-image:url('images/menu2.jpg');"></div>
+          <div class="menu-content">
+            <div class="menu-title">
+              <h3>ยำแซลมอน</h3>
+              <div class="price">129 บาท</div>
+            </div>
+            <p>แซลมอนชิ้นแน่น คลุกน้ำยำสูตรนัว หอมมะนาวและพริกสด กินแล้วสดชื่นแซ่บสะใจ</p>
+            <div class="menu-tags">
+              <span>สดใหม่</span>
+              <span>เมนูฮิต</span>
+              <span>สายแซลมอน</span>
+            </div>
+            <a href="#order" class="btn btn-primary">สั่งเมนูนี้</a>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-image" style="background-image:url('images/hero.jpg');"></div>
+          <div class="menu-content">
+            <div class="menu-title">
+              <h3>ยำทะเลรวม</h3>
+              <div class="price">119 บาท</div>
+            </div>
+            <p>รวมกุ้ง หมึก หอย แบบจัดเต็ม คลุกน้ำยำรสจัดจ้าน หอมเครื่องสมุนไพรทุกคำ</p>
+            <div class="menu-tags">
+              <span>ทะเลแน่น</span>
+              <span>แซ่บถึงเครื่อง</span>
+              <span>ขายดีมาก</span>
+            </div>
+            <a href="#order" class="btn btn-primary">สั่งเมนูนี้</a>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-image" style="background-image:url('images/menu3.jpg');"></div>
+          <div class="menu-content">
+            <div class="menu-title">
+              <h3>ยำหมูยอไข่แดง</h3>
+              <div class="price">89 บาท</div>
+            </div>
+            <p>หมูยอเด้ง ๆ จับคู่ไข่แดงมันนัว เพิ่มความเข้มข้นให้ยำอร่อยขึ้นแบบหยุดไม่อยู่</p>
+            <div class="menu-tags">
+              <span>นัวมาก</span>
+              <span>คุ้มราคา</span>
+              <span>ทานง่าย</span>
+            </div>
+            <a href="#order" class="btn btn-primary">สั่งเมนูนี้</a>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-image" style="background-image:url('images/menu4.png');"></div>
+          <div class="menu-content">
+            <div class="menu-title">
+              <h3>ยำวุ้นเส้นโบราณ</h3>
+              <div class="price">79 บาท</div>
+            </div>
+            <p>เมนูคลาสสิกที่ใครก็รัก วุ้นเส้นเหนียวนุ่ม รสเปรี้ยวหวานเค็มเผ็ดลงตัวทุกคำ</p>
+            <div class="menu-tags">
+              <span>อิ่มคุ้ม</span>
+              <span>คลาสสิก</span>
+              <span>สั่งบ่อย</span>
+            </div>
+            <a href="#order" class="btn btn-primary">สั่งเมนูนี้</a>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-image" style="background-image:url('images/menu5.jpg');"></div>
+          <div class="menu-content">
+            <div class="menu-title">
+              <h3>ยำปูม้า</h3>
+              <div class="price">139 บาท</div>
+            </div>
+            <p>ปูม้าสดเนื้อหวาน คลุกน้ำยำสุดจี๊ด ได้ความสดและความแซ่บในกล่องเดียว</p>
+            <div class="menu-tags">
+              <span>พรีเมียม</span>
+              <span>สดหวาน</span>
+              <span>สายซีฟู้ด</span>
+            </div>
+            <a href="#order" class="btn btn-primary">สั่งเมนูนี้</a>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-image" style="background-image:url('images/menu6.jpeg');"></div>
+          <div class="menu-content">
+            <div class="menu-title">
+              <h3>ยำรวมแซ่บสุดคุ้ม</h3>
+              <div class="price">99 บาท</div>
+            </div>
+            <p>รวมของอร่อยหลายอย่างในกล่องเดียว เหมาะสำหรับคนที่อยากได้ทั้งความคุ้มและความแซ่บ</p>
+            <div class="menu-tags">
+              <span>เซ็ตคุ้ม</span>
+              <span>ครบเครื่อง</span>
+              <span>แนะนำ</span>
+            </div>
+            <a href="#order" class="btn btn-primary">สั่งเมนูนี้</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section benefits">
+    <div class="container">
+      <h2 class="section-title">สั่งยำยายตือแล้วได้อะไร?</h2>
+      <p class="section-subtitle">
+        ไม่ใช่แค่อาหารแซ่บ แต่คือประสบการณ์ที่ตอบโจทย์คนชอบของอร่อยแบบสั่งง่ายและคุ้มจริง
+      </p>
+
+      <div class="benefit-grid">
+        <div class="card benefit-card">
+          <h3>อร่อยสะใจแบบสายแซ่บต้องรัก</h3>
+          <p>รสชาติชัดถึงเครื่อง กินแล้วไม่จืด ไม่เลี่ยน และไม่น่าเบื่อ เพราะทุกเมนูถูกออกแบบให้เด่นเรื่องความจัดจ้าน</p>
+        </div>
+        <div class="card benefit-card">
+          <h3>มั่นใจเรื่องความสดและความสะอาด</h3>
+          <p>เหมาะกับลูกค้าที่อยากกินยำแบบสบายใจ ได้ทั้งความอร่อยและความรู้สึกเชื่อมั่นในร้าน</p>
+        </div>
+        <div class="card benefit-card">
+          <h3>คุ้มค่าทุกบาทที่จ่าย</h3>
+          <p>ปริมาณเหมาะสม เครื่องแน่น วัตถุดิบดี โปรโมชั่นคุ้ม ทำให้ลูกค้ารู้สึกว่าคุ้มเกินราคา</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">เสียงจากลูกค้าสายแซ่บ</h2>
+      <p class="section-subtitle">
+        รีวิวจากลูกค้าทั้งหมดของเรา
+      </p>
+
+      <div class="review-grid">
+        <div class="card review-card">
+          <div class="stars">★★★★★</div>
+          <h3>“ยำนัวมาก สั่งครั้งแรกแล้วติดใจ”</h3>
+          <p>น้ำยำเข้มข้น เครื่องแน่นเกินคาด รสชาติจัดจ้านกำลังดี กินแล้วอยากสั่งซ้ำอีกแน่นอน</p>
+          <strong>- เมย์, นักศึกษา</strong>
+        </div>
+        <div class="card review-card">
+          <div class="stars">★★★★★</div>
+          <h3>“ของสด สะอาด แพ็กมาดีมาก”</h3>
+          <p>สั่งตอนพักเที่ยงถึงไวมาก กล่องสะอาด ของไม่หก รสชาติดีเหมือนร้านดังในเมืองเลย</p>
+          <strong>- อาร์ม, พนักงานออฟฟิศ</strong>
+        </div>
+        <div class="card review-card">
+          <div class="stars">★★★★★</div>
+          <h3>“หมูยอไข่แดงคือนัวสุด”</h3>
+          <p>ชอบตรงที่เลือกระดับความเผ็ดได้ และให้เครื่องมาเยอะมาก รู้สึกว่าคุ้มราคาจริง</p>
+          <strong>- ฝน, ลูกค้าประจำ</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section promo">
+    <div class="container">
+      <div class="promo-box">
+        <h2>โปรแซ่บวันนี้เท่านั้น!</h2>
+
+        <div class="promo-tags">
+          <span>ซื้อ 2 กล่อง ส่งฟรี</span>
+          <span>ออเดอร์แรก ลด 10%</span>
+          <span>ครบ 199 บาท ฟรีไข่แดง</span>
+        </div>
+
+        <a href="#order" class="btn btn-primary">รับโปรแล้วสั่งเลย</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">คำถามที่ลูกค้าถามบ่อย</h2>
+     
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>เลือกระดับความเผ็ดได้ไหม?</h3>
+          <p>ได้ สามารถเลือกระดับความเผ็ดได้ตามต้องการ ตั้งแต่เผ็ดน้อยจนถึงเผ็ดจัดเต็ม</p>
+        </div>
+        <div class="faq-item">
+          <h3>มีบริการเดลิเวอรี่ไหม?</h3>
+          <p>มี รองรับการสั่งแบบเดลิเวอรี่และสั่งล่วงหน้าเพื่อความสะดวกของลูกค้า</p>
+        </div>
+        <div class="faq-item">
+          <h3>วัตถุดิบสดใหม่ไหม?</h3>
+          <p>ร้านคัดวัตถุดิบสดใหม่ทุกวัน และเตรียมอาหารแบบสะอาดเพื่อคุณภาพที่ดีในทุกกล่อง</p>
+        </div>
+        <div class="faq-item">
+          <h3>เปิดร้านช่วงเวลาไหน?</h3>
+          <p>เวลาเปิด-ปิดของร้าน 11:00 - 20:00 น.</p>
+        </div>
+        <div class="faq-item">
+          <h3>สั่งเป็นเซ็ตได้ไหม?</h3>
+          <p>ได้ สามารถจัดชุดเมนูสุดคุ้มสำหรับ 2-3 คน หรือปรับเปลี่ยนเมนูได้ตามความต้องการ</p>
+        </div>
+        <div class="faq-item">
+          <h3>เหมาะกับใครที่สุด?</h3>
+          <p>เหมาะกับคนที่ชอบอาหารรสจัด ชอบความคุ้มค่า และอยากสั่งอาหารง่าย ๆ ผ่านมือถือ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section final-cta" id="order">
+    <div class="container">
+      <h2>หิวเมื่อไหร่ ก็ให้ยำยายตือจัดให้</h2>
+      <p>
+        แซ่บถึงเครื่อง สดใหม่ทุกกล่อง เครื่องแน่น คุ้มราคา พร้อมโปรโมชั่นที่ช่วยให้สั่งวันนี้คุ้มกว่าที่เคย
+        อย่าปล่อยให้ความอยากแซ่บต้องรอนาน
+      </p>
+      <a href="#" class="btn btn-primary">สั่งยำตอนนี้</a>
+
+      <div class="contact-box">
+        <div class="contact-chip">LINE: @yumyaitue</div>
+        <div class="contact-chip">โทร: 08x-xxx-xxxx</div>
+        <div class="contact-chip">เปิดทุกวัน 11:00 - 20:00</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 ยำยายตือ - Sale Page สำหรับงานออกแบบเว็บไซต์หน้าเดียว
+  </footer>
+
+</body>
+</html>
